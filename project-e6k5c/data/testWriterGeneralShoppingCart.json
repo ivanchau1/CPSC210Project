@@ -1,0 +1,19 @@
+{
+    "books": [
+        {
+            "author": "GEORGE ORWELL",
+            "price": 15.99,
+            "isbn": "9780451526342",
+            "title": "ANIMAL FARM",
+            "inventory": 7
+        },
+        {
+            "author": "GEORGE ORWELL",
+            "price": 17.99,
+            "isbn": "9780451524936",
+            "title": "1984",
+            "inventory": 7
+        }
+    ],
+    "total price": 33.98
+}

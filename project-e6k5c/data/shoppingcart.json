@@ -1,0 +1,19 @@
+{
+    "books": [
+        {
+            "author": "George Orwell",
+            "price": 11.99,
+            "isbn": "9780141036137",
+            "title": "Animal Farm",
+            "inventory": 19
+        },
+        {
+            "author": "George Orwell",
+            "price": 20.99,
+            "isbn": "9780735234611",
+            "title": "1984",
+            "inventory": 24
+        }
+    ],
+    "total price": 32.98
+}
